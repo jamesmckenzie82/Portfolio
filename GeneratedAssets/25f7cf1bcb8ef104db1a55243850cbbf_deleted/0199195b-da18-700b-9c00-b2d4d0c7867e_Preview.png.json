@@ -1,0 +1,11 @@
+{
+    "asset": "25f7cf1bcb8ef104db1a55243850cbbf",
+    "fileName": "0199195b-da18-700b-9c00-b2d4d0c7867e_Preview.png",
+    "prompt": "repeating slime, yellow",
+    "negativePrompt": "",
+    "model": "575ecf67-4425-4939-97b9-5e138b8ee234",
+    "modelName": "Unity Texture2D",
+    "customSeed": 2087258316,
+    "w3CTraceId": "10fb334efe12d2c1f56a77cc104edd88",
+    "refinementMode": "Generation"
+}

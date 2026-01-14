@@ -1,0 +1,11 @@
+{
+    "asset": "25f7cf1bcb8ef104db1a55243850cbbf",
+    "fileName": "01991962-1e06-7e26-8415-0ecd4b69d600_Preview.png",
+    "prompt": "repeating leaves on the forest floor",
+    "negativePrompt": "",
+    "model": "575ecf67-4425-4939-97b9-5e138b8ee234",
+    "modelName": "Unity Texture2D",
+    "customSeed": 2129762846,
+    "w3CTraceId": "45139df446d290943a3e9e9a6c091f4f",
+    "refinementMode": "Generation"
+}

@@ -1,0 +1,20 @@
+{
+    "asset": "64beca27815a86345afc0c48159908de",
+    "fileName": "019b0fa1-35ea-784f-87c1-1dffa4ae62a5.png",
+    "prompt": "professional, lively, button, light blue theme, will be used against gray background, suitable for portfolio",
+    "negativePrompt": "",
+    "model": "67bfd488-3588-4076-9d7b-14710382cf78",
+    "modelName": "Game UI Elements (Flux)",
+    "customSeed": -1,
+    "w3CTraceId": "23fb7cd94162c8c5be6b744f7b70f007",
+    "refinementMode": "Generation",
+    "pixelateTargetSize": 0,
+    "pixelateKeepImageSize": false,
+    "pixelatePixelBlockSize": 0,
+    "pixelateMode": 0,
+    "pixelateOutlineThickness": 0,
+    "doodles": {
+        "m_Items": []
+    },
+    "upscaleFactor": 0
+}

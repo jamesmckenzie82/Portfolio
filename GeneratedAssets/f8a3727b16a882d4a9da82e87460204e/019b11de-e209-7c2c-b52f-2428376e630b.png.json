@@ -1,0 +1,29 @@
+{
+    "asset": "f8a3727b16a882d4a9da82e87460204e",
+    "fileName": "019b11de-e209-7c2c-b52f-2428376e630b.png",
+    "prompt": "depressed, recessed",
+    "negativePrompt": "",
+    "model": "67bfd488-3588-4076-9d7b-14710382cf78",
+    "modelName": "Game UI Elements (Flux)",
+    "customSeed": -1,
+    "w3CTraceId": "391f95e42f31b6197163c93446c9bca8",
+    "refinementMode": "Generation",
+    "pixelateTargetSize": 0,
+    "pixelateKeepImageSize": false,
+    "pixelatePixelBlockSize": 0,
+    "pixelateMode": 0,
+    "pixelateOutlineThickness": 0,
+    "doodles": {
+        "m_Items": [
+            {
+                "doodleReferenceType": 7,
+                "doodle": [],
+                "label": "Image",
+                "strength": 0.5,
+                "invertStrength": false,
+                "assetReferenceGuid": "a7a2558ce3b5dae4a9b3e1057229d09f"
+            }
+        ]
+    },
+    "upscaleFactor": 0
+}

@@ -1,0 +1,20 @@
+{
+    "asset": "e672b5878e2f34d4896813e9cbc7bb9b",
+    "fileName": "01991562-e68c-7fce-9420-afaff71ba912.jpg",
+    "prompt": "yellow circle outline, transparent inner, transparent background",
+    "negativePrompt": "",
+    "model": "94c4260f-b988-40e7-b3d3-435b9f449bd0",
+    "modelName": "Flux.1 Dev",
+    "customSeed": -1,
+    "w3CTraceId": "264c3573ab286ee97218b26969dde1e4",
+    "refinementMode": "Generation",
+    "pixelateTargetSize": 0,
+    "pixelateKeepImageSize": false,
+    "pixelatePixelBlockSize": 0,
+    "pixelateMode": 0,
+    "pixelateOutlineThickness": 0,
+    "doodles": {
+        "m_Items": []
+    },
+    "upscaleFactor": 0
+}

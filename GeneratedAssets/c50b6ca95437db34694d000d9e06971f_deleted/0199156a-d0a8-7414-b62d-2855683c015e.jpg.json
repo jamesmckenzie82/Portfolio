@@ -1,0 +1,20 @@
+{
+    "asset": "c50b6ca95437db34694d000d9e06971f",
+    "fileName": "0199156a-d0a8-7414-b62d-2855683c015e.jpg",
+    "prompt": "button frame, sci-fi",
+    "negativePrompt": "",
+    "model": "94c4260f-b988-40e7-b3d3-435b9f449bd0",
+    "modelName": "Flux.1 Dev",
+    "customSeed": -1,
+    "w3CTraceId": "68c3fbeee2f1b658c6f95114f544c684",
+    "refinementMode": "Generation",
+    "pixelateTargetSize": 0,
+    "pixelateKeepImageSize": false,
+    "pixelatePixelBlockSize": 0,
+    "pixelateMode": 0,
+    "pixelateOutlineThickness": 0,
+    "doodles": {
+        "m_Items": []
+    },
+    "upscaleFactor": 0
+}

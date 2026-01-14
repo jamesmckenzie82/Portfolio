@@ -1,0 +1,20 @@
+{
+    "asset": "f3bdf90677f9ceb41bbe229571c2be67",
+    "fileName": "01991964-3854-776d-8cf7-05a348de5d1c.jpg",
+    "prompt": "cute space ship",
+    "negativePrompt": "",
+    "model": "55f71215-6b73-4707-881e-69c61aca68c0",
+    "modelName": "3D Icons",
+    "customSeed": -1,
+    "w3CTraceId": "cb6425c2c9631046317ff6fd8453d748",
+    "refinementMode": "Generation",
+    "pixelateTargetSize": 0,
+    "pixelateKeepImageSize": false,
+    "pixelatePixelBlockSize": 0,
+    "pixelateMode": 0,
+    "pixelateOutlineThickness": 0,
+    "doodles": {
+        "m_Items": []
+    },
+    "upscaleFactor": 0
+}

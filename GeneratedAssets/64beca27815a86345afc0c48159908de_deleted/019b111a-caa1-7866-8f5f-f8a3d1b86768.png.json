@@ -1,0 +1,20 @@
+{
+    "asset": "64beca27815a86345afc0c48159908de",
+    "fileName": "019b111a-caa1-7866-8f5f-f8a3d1b86768.png",
+    "prompt": "professional, lively, button, use this color value as the theme 99CCFF, will be used against gray background, suitable for portfolio",
+    "negativePrompt": "",
+    "model": "67bfd488-3588-4076-9d7b-14710382cf78",
+    "modelName": "Game UI Elements (Flux)",
+    "customSeed": -1,
+    "w3CTraceId": "47923edc8f07951992063adacf89378c",
+    "refinementMode": "Generation",
+    "pixelateTargetSize": 0,
+    "pixelateKeepImageSize": false,
+    "pixelatePixelBlockSize": 0,
+    "pixelateMode": 0,
+    "pixelateOutlineThickness": 0,
+    "doodles": {
+        "m_Items": []
+    },
+    "upscaleFactor": 0
+}

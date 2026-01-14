@@ -1,0 +1,20 @@
+{
+    "asset": "e672b5878e2f34d4896813e9cbc7bb9b",
+    "fileName": "01991561-4c31-7983-9309-c39fc6f41286.png",
+    "prompt": "yellow circle outline, transparent inner, transparent background",
+    "negativePrompt": "",
+    "model": "bec6de48-894c-4734-b15c-33bd94f3a0e4",
+    "modelName": "Pudgy Props",
+    "customSeed": -1,
+    "w3CTraceId": "af0b6ba963522ab1d51fbba4d0e8c975",
+    "refinementMode": "Generation",
+    "pixelateTargetSize": 0,
+    "pixelateKeepImageSize": false,
+    "pixelatePixelBlockSize": 0,
+    "pixelateMode": 0,
+    "pixelateOutlineThickness": 0,
+    "doodles": {
+        "m_Items": []
+    },
+    "upscaleFactor": 0
+}
